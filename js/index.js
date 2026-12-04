@@ -725,7 +725,11 @@ const allProjects = [
     "date": "2026-06-08",
     "tags": "Image",
     "img": "images/papers-images/img-20260608-2.png",
-    "link": "https://ieeexplore.ieee.org/abstract/document/11554093"
+    "link": "https://arxiv.org/abs/2503.03199",
+    "journal": {
+      "name": "IEEE TMI",
+      "link": "https://ieeexplore.ieee.org/abstract/document/11554093"
+    }
   },
   {
     "title": "Fast and effective prediction of spatiotemporal nonlinear dynamics using the tailored RWKV architecture",
@@ -2328,14 +2332,6 @@ const allProjects = [
     link: "https://ieeexplore.ieee.org/abstract/document/10888487"
   },
   {
-    title: "PathRWKV: Enabling Whole Slide Prediction with Recurrent-Transformer",
-    description: "The paper proposes PathRWKV, a novel Recurrent-Transformer hybrid model for whole slide image (WSI) analysis in computational pathology. To address challenges in handling variable tile scales, model complexity, and training-inference trade-offs, PathRWKV integrates a dynamic recurrent structure for full-slide processing and adopts RWKV’s linear attention mechanism to reduce computational costs and mitigate overfitting. Multi-task learning jointly optimizes heterogeneous clinical indicators, improving training efficiency, while an asynchronous inference design enables sequential processing of all tiles during prediction. Evaluated across seven WSI datasets, PathRWKV achieves state-of-the-art performance in cancer subtyping, metastasis detection, and survival prediction, demonstrating superior generalization and scalability in pathology applications.",
-    date: "2025-03-05",
-    tags: "Image",
-    img: "images/papers-images/img-20250305-1.png",
-    link: "https://arxiv.org/abs/2503.03199"
-  },
-  {
     title: "Delta-WKV: A Novel Meta-in-Context Learner for MRI Super-Resolution",
     description: "The paper proposes Delta-WKV, a novel linear Transformer model for MRI super-resolution, integrating Meta-in-Context Learning (MiCL) and the Delta rule to dynamically adjust weights during inference for efficient local-global pattern recognition. Inspired by RWKV, Delta-WKV employs a quad-directional scanning mechanism and replaces traditional MLPs with a channel-mixing network, enhancing long-range dependency capture while preserving high-frequency details. Evaluated on IXI and fastMRI datasets, Delta-WKV achieves state-of-the-art PSNR/SSIM scores with 15% faster training and inference than SwinIR and MambaIR, demonstrating efficiency for clinical applications.",
     date: "2025-02-28",
@@ -2957,7 +2953,8 @@ function displayProjects() {
     const projectLink = document.createElement("a");
     projectLink.href = project.link;
     projectLink.target = "_blank";
-    projectLink.className =
+    const gridItem = project.journal ? document.createElement("div") : projectLink;
+    gridItem.className =
       "block transform transition-transform duration-200 hover:scale-105 h-[420px]";
 
     const projectCard = document.createElement("div");
@@ -2981,7 +2978,20 @@ function displayProjects() {
     `;
 
     projectLink.appendChild(projectCard);
-    projectGrid.appendChild(projectLink);
+    if (project.journal) {
+      gridItem.classList.add("relative");
+      projectLink.className = "block h-full";
+      projectLink.setAttribute("aria-label", project.title);
+      const journalLink = document.createElement("a");
+      journalLink.href = project.journal.link;
+      journalLink.target = "_blank";
+      journalLink.rel = "noopener noreferrer";
+      journalLink.textContent = project.journal.name;
+      journalLink.setAttribute("aria-label", `Read ${project.title} in ${project.journal.name}`);
+      journalLink.className = "absolute bottom-4 left-1/2 transform -translate-x-1/2 text-xs text-blue-600 underline";
+      gridItem.append(projectLink, journalLink);
+    }
+    projectGrid.appendChild(gridItem);
   });
 }
 
