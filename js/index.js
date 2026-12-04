@@ -1452,14 +1452,6 @@ const allProjects = [
   link: "https://ieeexplore.ieee.org/document/11240845"
   },
   {
-    title: "AFF-UNet-RWKV: A Lightweight Model for High-Quality Deblurring in Medical Imaging",
-    description: "This paper, based on RWKV-lite spatial mixer, proposes AFF-UNet-RWKV, a lightweight deep learning model for medical image deblurring. By integrating Attention Feature Fusion (AFF) with RWKV-lite, the model effectively fuses encoder-decoder features and captures long-range spatial dependencies. Experiments on the PathMNIST dataset show superior performance, achieving 32.03 dB PSNR and 0.898 SSIM, outperforming traditional methods and DeblurGAN in restoring image details and structures.",
-    date: "2025-11-20",
-    tags: "Image",
-    img: "images/papers-images/img-20251120-2.png",
-    link: "https://madison-proceedings.com/index.php/aetr/article/view/4338"
-  },
-  {
     title: "Evolution Strategies at the Hyperscale",
     description: "Applying its novel method to fine-tune RWKV-7 models, this paper introduces Evolution Guided General Optimization via Low-rank Learning (EGGROLL), an evolution strategies algorithm for backprop-free optimization of billion-parameter networks. EGGROLL overcomes the computational and memory bottlenecks of traditional ES by employing low-rank parameter perturbations, analogous to LoRA. This dramatically improves training throughput, enabling stable pre-training of novel recurrent architectures and outperforming gradient-based methods in reasoning tasks. The method's effectiveness is demonstrated across reinforcement learning, LLM fine-tuning, and pre-training from scratch with purely integer datatypes.",
     date: "2025-11-20",
