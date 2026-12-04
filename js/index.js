@@ -4,7 +4,7 @@ const allProjects = [
     "description": "Fine-tuning raised RWKV-7’s recall accuracy from 8% to 97% when a full name identified the target among 256 biographies. In synthetic recall tests, models with smaller recurrent states relied on cues even for shorter lists.",
     "date": "2026-11-30",
     "tags": "Language",
-    "img": "images/papers-images/rwkv-7dd67d41b709e56c.jpg",
+    "img": "images/papers-images/img-20261130-1.jpg",
     "link": "https://arxiv.org/abs/2611.40596"
   },
   {
@@ -12,7 +12,7 @@ const allProjects = [
     "description": "MT-RWKV uses a shared Vision RWKV backbone to segment breast lesions in ultrasound images and assign each image to one of three diagnostic classes. Five-fold validation yielded segmentation Dice scores of 83.09% on BUSI and 94.53% on BUS-UCLM.",
     "date": "2026-11-26",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-ccdb9c5099c8a32a.jpg",
+    "img": "images/papers-images/img-20261126-1.jpg",
     "link": "https://www.mdpi.com/2075-4418/16/23/4000"
   },
   {
@@ -20,7 +20,7 @@ const allProjects = [
     "description": "RWKV-MIL uses bidirectional WKV to aggregate pixel features for weakly supervised histopathology segmentation. With the number of scans held constant, replacing horizontal scans with Hilbert-curve scans improved F1 on positive images across three datasets.",
     "date": "2026-11-24",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-d60ded0f67ef969a.jpg",
+    "img": "images/papers-images/img-20261124-1.jpg",
     "link": "https://www.mdpi.com/2075-4418/16/23/3950"
   },
   {
@@ -28,7 +28,7 @@ const allProjects = [
     "description": "PestWeave uses visual prototypes to order its scans and semantic WKV to refine features for fine-grained pest recognition. On QianFSD, removing semantic WKV while retaining the prototypes and spatial scans reduced accuracy by 6.87 percentage points.",
     "date": "2026-11-23",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-e56f83de900ec0ae.jpg",
+    "img": "images/papers-images/img-20261123-1.jpg",
     "link": "https://arxiv.org/html/2611.30796v1"
   },
   {
@@ -36,7 +36,7 @@ const allProjects = [
     "description": "RWKV-RTM maintains separate recurrent states for an object and its background to track the object across video frames. Training the new temporal module with each of five existing trackers frozen improved tracking accuracy for all five.",
     "date": "2026-11-17",
     "tags": "3D/4D",
-    "img": "images/papers-images/rwkv-74a7b14cd2bde027.jpg",
+    "img": "images/papers-images/img-20261117-1.jpg",
     "link": "https://doi.org/10.1016/j.patcog.2026.115339"
   },
   {
@@ -44,7 +44,7 @@ const allProjects = [
     "description": "Elliptic-WKV extends bidirectional WKV propagation from a path to a learned two-dimensional grid. The authors evaluate how well it limits mixing across class boundaries and classifies hyperspectral pixels on three benchmarks.",
     "date": "2026-11-16",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-825246c4c10a0750.jpg",
+    "img": "images/papers-images/img-20261116-1.jpg",
     "link": "https://link.springer.com/article/10.1007/s10044-026-01813-w"
   },
   {
@@ -52,7 +52,7 @@ const allProjects = [
     "description": "DMBG-RWKV combines RWKV linear attention with information from adjacent medical image slices. Boundary features guide the decoder during segmentation. The model achieved mean Dice scores of 92.38% on ACDC and 73.27% on RRM.",
     "date": "2026-11-14",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-5f2286de0a75b743.jpg",
+    "img": "images/papers-images/img-20261114-1.jpg",
     "link": "https://link.springer.com/chapter/10.1007/978-981-92-7204-4_15"
   },
   {
@@ -60,7 +60,7 @@ const allProjects = [
     "description": "MusicRWKV learns from audio waveforms, spectra, and music metadata together. In two pretraining runs with the same data and optimization settings, adding Soft ROSA raised validation accuracy from 93.30% to 94.82%.",
     "date": "2026-11-12",
     "tags": "Audio",
-    "img": "images/papers-images/rwkv-b289a8d5fb0c90e0.jpg",
+    "img": "images/papers-images/img-20261112-1.jpg",
     "link": "https://arxiv.org/abs/2611.16718"
   },
   {
@@ -68,7 +68,7 @@ const allProjects = [
     "description": "CPCLNet uses RWKV to propagate affinities between class prototypes and image locations for few-shot medical image segmentation. The experiments test transfer from CT to MRI and from CT to PET.",
     "date": "2026-11-12",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-ab4ebedfec853bcc.jpg",
+    "img": "images/papers-images/img-20261112-2.jpg",
     "link": "https://doi.org/10.1109/TMI.2026.3753036"
   },
   {
@@ -76,7 +76,7 @@ const allProjects = [
     "description": "DAPointRWKV encodes incomplete point clouds with a geometry-aware RWKV backbone and progressively reconstructs the missing structure. The authors train on synthetic data and test transfer to real scans from ScanNet, Matterport3D, and KITTI.",
     "date": "2026-11-09",
     "tags": "3D/4D",
-    "img": "images/papers-images/rwkv-652f4671134f313d.jpg",
+    "img": "images/papers-images/img-20261109-1.jpg",
     "link": "https://doi.org/10.1145/3767308.3834902"
   },
   {
@@ -84,7 +84,7 @@ const allProjects = [
     "description": "A spatial and channel RWKV module combines priors from an individual image with a shared dictionary in a neural image codec. The authors report an average BD-rate reduction of 21.65% against VTM-22.0-Intra across seven benchmarks.",
     "date": "2026-11-05",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-1b801dd13d74ebe7.jpg",
+    "img": "images/papers-images/img-20261105-1.jpg",
     "link": "https://arxiv.org/abs/2611.07644"
   },
   {
@@ -92,7 +92,7 @@ const allProjects = [
     "description": "Window-WKV lets pixel-level prediction tasks exchange features inside local windows of a multistage decoder. The authors evaluate joint dense prediction on PASCAL-Context and NYUDv2.",
     "date": "2026-11",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-b996df537b565a45.jpg",
+    "img": "images/papers-images/img-20261108-1.jpg",
     "link": "https://doi.org/10.1016/j.patcog.2026.115305"
   },
   {
@@ -100,7 +100,7 @@ const allProjects = [
     "description": "AHP-RWKV models wind turbine operating histories with adaptive time decay and uses hierarchical prototypes to account for differences between turbines. The authors evaluate remaining useful life predictions for 36 turbines at three wind farms in the CARE dataset.",
     "date": "2026-11",
     "tags": "Sequence",
-    "img": "images/papers-images/rwkv-c5500096daf881aa.jpg",
+    "img": "images/papers-images/img-20261128-1.jpg",
     "link": "https://doi.org/10.1016/j.isci.2026.118386"
   },
   {
@@ -108,7 +108,7 @@ const allProjects = [
     "description": "The authors compare RWKV attention variants in three retinal vessel segmentation backbones on CHASE_DB1 and HRF. Pairing FSGNet with RWKV-Hybrid yielded an F1 score of 0.8369 on HRF.",
     "date": "2026-10-26",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-2b753ae288a5ae8a.jpg",
+    "img": "images/papers-images/img-20261026-1.jpg",
     "link": "https://doi.org/10.1145/3841905.3841928"
   },
   {
@@ -116,7 +116,7 @@ const allProjects = [
     "description": "PRFusion uses RWKV in both the encoder and the decoder to progressively align and fuse structural and functional information from different imaging modalities. The authors evaluate three medical image fusion tasks and release their implementation.",
     "date": "2026-10-22",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-815d402a5a309626.jpg",
+    "img": "images/papers-images/img-20261022-1.jpg",
     "link": "https://doi.org/10.1016/j.asoc.2026.116704"
   },
   {
@@ -148,7 +148,7 @@ const allProjects = [
     "description": "Wavelets enhance features in license plate images before a hybrid RWKV–Transformer sequence module recognizes the characters. The authors evaluate the recognition system on the CCPD dataset.",
     "date": "2026-10-13",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-d4b75b13011ad852.jpg",
+    "img": "images/papers-images/img-20261013-1.jpg",
     "link": "https://ssrn.com/abstract=7607420"
   },
   {
@@ -188,7 +188,7 @@ const allProjects = [
     "description": "ATID-Net combines depth and illumination cues with Wave-Shift and Cross-WKV in a Vision RWKV backbone. A single model removes rain streaks from both daytime and nighttime images.",
     "date": "2026-10-08",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-556d1fb85ed41b33.jpg",
+    "img": "images/papers-images/img-20261008-1.jpg",
     "link": "https://doi.org/10.1016/j.eswa.2026.134672"
   },
   {
@@ -196,7 +196,7 @@ const allProjects = [
     "description": "RWKVHSI uses separate WKV recurrences to model spectral sequences and spatial neighborhoods in hyperspectral images, then adaptively fuses the two streams. The authors test classification on Indian Pines, Houston2013, and WHU-Hi-LongKou.",
     "date": "2026-10-08",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-da04846f61c822dc.jpg",
+    "img": "images/papers-images/img-20261008-2.jpg",
     "link": "https://doi.org/10.1109/JSTARS.2026.3741526"
   },
   {
@@ -212,7 +212,7 @@ const allProjects = [
     "description": "A hybrid temporal convolution and RWKV model forecasts the air quality index. In the configuration tested, adding digital twin information yielded no improvement on any of the three forecasting metrics.",
     "date": "2026-10-01",
     "tags": "Sequence",
-    "img": "images/papers-images/rwkv-df7848a486798870.jpg",
+    "img": "images/papers-images/img-20261001-1.jpg",
     "link": "https://zenodo.org/records/23864619"
   },
   {
@@ -220,7 +220,7 @@ const allProjects = [
     "description": "B³D-RWKV turns RWKV into a blockwise bidirectional discrete diffusion language model, scaling up to 7.2 billion parameters. Across eight tasks, the authors compare generation quality and speed and report average decoding throughput 1.6 times that of the comparison method.",
     "date": "2026-10",
     "tags": "Language",
-    "img": "images/papers-images/rwkv-140edc922abbe592.jpg",
+    "img": "images/papers-images/img-20261024-1.jpg",
     "link": "https://aclanthology.org/2026.findings-emnlp.940/"
   },
   {
@@ -228,7 +228,7 @@ const allProjects = [
     "description": "The authors vary the number of causal language modeling updates in the same RWKV-7 architecture and compare a reversed-mask training objective. Across three random seeds, fewer causal updates reduced the late-training drop in BLiMP scores.",
     "date": "2026-10",
     "tags": "Language",
-    "img": "images/papers-images/rwkv-e78f2e38942004f7.jpg",
+    "img": "images/papers-images/img-20261029-1.jpg",
     "link": "https://aclanthology.org/2026.babylm-main.1/"
   },
   {
@@ -244,7 +244,7 @@ const allProjects = [
     "description": "E²I-VRWKV incorporates epipolar plane geometry into Vision RWKV to model both spatial structure and changes in viewpoint. It achieves 86.55% mean intersection over union on UrbanLF-Real light field semantic segmentation.",
     "date": "2026-09-29",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-a4b6522a13672a57.jpg",
+    "img": "images/papers-images/img-20260929-2.jpg",
     "link": "https://proceedings.mlr.press/v306/zhang26bs.html"
   },
   {
@@ -284,7 +284,7 @@ const allProjects = [
     "description": "DRWKV incorporates cues from a dual-pixel sensor into its recurrent state to restore image regions obscured by raindrops. The authors collect day and night images at different light levels and raindrop intensities and evaluate the model on new and existing benchmarks.",
     "date": "2026-09-24",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-d02ff3c324e75451.jpg",
+    "img": "images/papers-images/img-20260924-1.jpg",
     "link": "https://openreview.net/forum?id=BPGDlHCoK4"
   },
   {
@@ -292,7 +292,7 @@ const allProjects = [
     "description": "Prism uses sparse gated propagation and uncertainty-aware fusion in Pulse RWKV to segment cracks when sensor data is missing. The authors evaluate three datasets and report an F1 score of 0.8217 with 90% of depth data missing.",
     "date": "2026-09-24",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-10704ee9297b3da5.jpg",
+    "img": "images/papers-images/img-20260924-2.jpg",
     "link": "https://neurips.cc/virtual/2026/loc/sydney/poster/150387"
   },
   {
@@ -300,7 +300,7 @@ const allProjects = [
     "description": "EngramState uses RWKV to encode tool definitions into recurrent states ahead of time. It reuses those states when generating function calls for a query. The authors evaluate on-device efficiency with DroidCall on a Galaxy S25 Ultra.",
     "date": "2026-09-24",
     "tags": "Language",
-    "img": "images/papers-images/rwkv-df591736d8ab2807.jpg",
+    "img": "images/papers-images/img-20260924-3.jpg",
     "link": "https://openreview.net/forum?id=ev5gqvsLa0"
   },
   {
@@ -308,7 +308,7 @@ const allProjects = [
     "description": "LaLanD uses bidirectional RWKV-7 as the denoising backbone of a masked diffusion language model. The authors train a 1.3B-parameter model from scratch on 120B DCLM tokens and evaluate language modeling on seven corpora and long-document reading.",
     "date": "2026-09-19",
     "tags": "Language",
-    "img": "images/papers-images/rwkv-ca85e8dc53a10a6f.jpg",
+    "img": "images/papers-images/img-20260919-1.jpg",
     "link": "https://openreview.net/forum?id=m0mmICi5Sd"
   },
   {
@@ -316,7 +316,7 @@ const allProjects = [
     "description": "S-RWKV adds a removable matrix memory to a physics-informed neural network. Across six benchmarks with fixed input encoding and training conditions, removing the memory reduced mean error on most of the scalar problems.",
     "date": "2026-09-18",
     "tags": "General",
-    "img": "images/papers-images/rwkv-e7ddf2684a3878e0.jpg",
+    "img": "images/papers-images/img-20260918-1.jpg",
     "link": "https://openreview.net/forum?id=Q69YKV1Pgp"
   },
   {
@@ -324,7 +324,7 @@ const allProjects = [
     "description": "Four-directional Vision RWKV propagates polyp features along the mucosa inside the endoscope's field of view to synthesize training images for segmentation. With attention and gating held fixed, adding recurrent propagation lowered FID from 74.25 to 61.02.",
     "date": "2026-09-17",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-be9a473771aacbc3.jpg",
+    "img": "images/papers-images/img-20260917-1.jpg",
     "link": "https://arxiv.org/abs/2609.19966"
   },
   {
@@ -348,7 +348,7 @@ const allProjects = [
     "description": "An RWKV temporal module combines satellite navigation estimates of precipitable water with surface weather observations. The authors train on 2023 data and test multiple forecast horizons the following year at more than 100 stations in three provinces.",
     "date": "2026-09-02",
     "tags": "Sequence",
-    "img": "images/papers-images/rwkv-5c569555026fa53e.jpg",
+    "img": "images/papers-images/img-20260902-1.jpg",
     "link": "https://doi.org/10.1109/JSTARS.2026.3729834"
   },
   {
@@ -356,7 +356,7 @@ const allProjects = [
     "description": "VERSA uses V-BAR RWKV to propagate features in both directions along three spatial axes and learns how much to weight each direction. The study compares this approach with uniform aggregation on 12 public CT, MRI, and OCT segmentation benchmarks.",
     "date": "2026-09-01",
     "tags": "3D/4D",
-    "img": "images/papers-images/rwkv-cb0438adbc909f8c.jpg",
+    "img": "images/papers-images/img-20260901-1.jpg",
     "link": "https://openreview.net/forum?id=AR5UcvKrv0"
   },
   {
@@ -364,7 +364,7 @@ const allProjects = [
     "description": "FORMA uses an RWKV-style recurrence to write feedback from observations into spatial memory. In experiments on sea surface temperature and Arctic sea ice, it reduced regional RMSE for 90-day temperature forecasts by 19.1% relative to a matched RWKV baseline.",
     "date": "2026-09-01",
     "tags": "Sequence",
-    "img": "images/papers-images/rwkv-0d47bd4481cc0aa2.jpg",
+    "img": "images/papers-images/img-20260901-2.jpg",
     "link": "https://openreview.net/forum?id=TNG9ebPhtF"
   },
   {
@@ -436,7 +436,7 @@ const allProjects = [
     "description": "MSFusion uses convolutions for local structure and Vision RWKV to exchange features across an image. Five-fold validation covers three modality pairs. Removing Vision RWKV reduced SSIM for CT–MRI fusion from 0.7251 to 0.6967.",
     "date": "2026-08-06",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-a5d97f925bb64564.jpg",
+    "img": "images/papers-images/img-20260806-1.jpg",
     "link": "https://doi.org/10.3390/bios16080423"
   },
   {
@@ -468,7 +468,7 @@ const allProjects = [
     "description": "VRWKV-DETR combines a Vision RWKV backbone with dense query selection for small-object detection. The detector achieved 40.5% AP on VisDrone and 53.3% AP on MS COCO.",
     "date": "2026-08",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-f26dc3d31ee2f7da.jpg",
+    "img": "images/papers-images/img-20260818-3.jpg",
     "link": "https://doi.org/10.1016/j.eswa.2026.134086"
   },
   {
@@ -476,7 +476,7 @@ const allProjects = [
     "description": "CAP-Net uses a CAP-RWKV branch to learn global features for 3D tumor segmentation, with PET as the primary input and CT providing complementary information. The authors compare accuracy, model size, and performance on small lesions across AutoPET, HECKTOR, and PSMA.",
     "date": "2026-08",
     "tags": "3D/4D",
-    "img": "images/papers-images/rwkv-491970bd120a5d93.jpg",
+    "img": "images/papers-images/img-20260807-1.jpg",
     "link": "https://doi.org/10.1016/j.inffus.2026.104690"
   },
   {
@@ -572,7 +572,7 @@ const allProjects = [
     "description": "SegRWKV uses convolutions in the first three encoder stages and pretrained Vision RWKV in the final stage. After staged freezing and joint training, the authors compare segmentation accuracy, runtime, and GPU memory use across three imaging tasks.",
     "date": "2026-07-14",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-d0e5866a7ad07a09.jpg",
+    "img": "images/papers-images/img-20260714-1.jpg",
     "link": "https://academic.oup.com/jcde/article/13/8/196/8734299"
   },
   {
@@ -580,7 +580,7 @@ const allProjects = [
     "description": "SD²RWKV adds dual-stream shifts and content-aware bidirectional modeling to Vision RWKV for pixel-level segmentation of irregular cracks. The model has about 1.11 million parameters and achieved an F1 score of 0.8403 on TUT.",
     "date": "2026-07-13",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-b44b90286727bca4.jpg",
+    "img": "images/papers-images/img-20260713-1.jpg",
     "link": "https://doi.org/10.1109/tii.2026.3706792"
   },
     {
@@ -604,7 +604,7 @@ const allProjects = [
     "description": "The authors adapt RWKV linear attention to extract a target speaker's voice from a mixture as audio arrives. The 3.18M-parameter model achieved a real-time factor of 0.31 on a single CPU core. The study also evaluates extraction under heavy noise.",
     "date": "2026-07",
     "tags": "Audio",
-    "img": "images/papers-images/rwkv-f9d9ca54679b894b.jpg",
+    "img": "images/papers-images/img-20260703-1.jpg",
     "link": "https://doi.org/10.1109/icicc71012.2026.11638014"
   },
   {
@@ -620,7 +620,7 @@ const allProjects = [
     "description": "SABRE combines low-rank compression with BF16 hardware acceleration for SpikeGPT's spiking RWKV recurrence. The authors measure the cost of different compression ratios and compare model performance before and after compression on WikiText-2 and SST-2.",
     "date": "2026-06-27",
     "tags": "General",
-    "img": "images/papers-images/rwkv-fbc5b1eec2265c19.jpg",
+    "img": "images/papers-images/img-20260627-1.jpg",
     "link": "https://doi.org/10.1145/3801487.3801814"
   },
   {
@@ -628,7 +628,7 @@ const allProjects = [
     "description": "The authors fit a state mapping between two 1.5B-parameter RWKV-7 checkpoints. They load the recurrent state produced by one checkpoint into the other to test whether information learned from the context transfers between models.",
     "date": "2026-06-26",
     "tags": "General",
-    "img": "images/papers-images/rwkv-a9d25729bb786b76.jpg",
+    "img": "images/papers-images/img-20260626-1.jpg",
     "link": "https://zenodo.org/records/20931468"
   },
   {
@@ -644,7 +644,7 @@ const allProjects = [
     "description": "SpatioPrompt combines spatial attention with prompts generated for each image. Its FewShotEnhancedRWKV decoder uses gated recurrence to turn image features into prompts for few-shot anomaly detection across three medical imaging tasks.",
     "date": "2026-06-24",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-6e03e9a24f644355.jpg",
+    "img": "images/papers-images/img-20260624-2.jpg",
     "link": "https://doi.org/10.1109/JBHI.2026.3706621"
   },
   {
@@ -756,7 +756,7 @@ const allProjects = [
     "description": "HMS-RWKV pairs a lightweight spatial branch with an RWKV temporal branch to recognize human activities from Wi-Fi signals. The released training code selects checkpoints by test-set accuracy, which affects how the reported scores can be interpreted.",
     "date": "2026-05-24",
     "tags": "Sequence",
-    "img": "images/papers-images/rwkv-dade98cc5029bcbd.jpg",
+    "img": "images/papers-images/img-20260524-1.jpg",
     "link": "https://doi.org/10.1109/icc59461.2026.11586951"
   },
   {
@@ -780,7 +780,7 @@ const allProjects = [
     "description": "U-DiR uses a U-shaped RWKV network with skip connections as its diffusion backbone. Visual feature alignment and adversarial learning support translation between MRI and CT images using unpaired training data.",
     "date": "2026-05-15",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-460dc6ea4182e0e2.jpg",
+    "img": "images/papers-images/img-20260515-2.jpg",
     "link": "https://doi.org/10.1145/3804601.3804694"
   },
   {
@@ -804,7 +804,7 @@ const allProjects = [
     "description": "WriteSAE trains sparse autoencoders to match a recurrent model's state update rule. On selected layers and heads of RWKV-7 1.5B, the authors measure how sparse features align with native write directions and compare the results with other recurrent architectures.",
     "date": "2026-05-12",
     "tags": "General",
-    "img": "images/papers-images/rwkv-5f3f4dc4e7e538ec.jpg",
+    "img": "images/papers-images/img-20260512-1.jpg",
     "link": "https://arxiv.org/abs/2605.12770"
   },
   {
@@ -820,7 +820,7 @@ const allProjects = [
     "description": "RWKV-TS estimates indoor position from sequences of inertial measurements, nonvisual landmarks, and Wi-Fi fingerprints. It achieved mean positioning errors of 4.245 m and 4.171 m in two underground garages.",
     "date": "2026-05-01",
     "tags": "Sequence",
-    "img": "images/papers-images/rwkv-2308b352bece82ae.jpg",
+    "img": "images/papers-images/img-20260501-1.jpg",
     "link": "https://link.springer.com/chapter/10.1007/978-981-95-3316-9_23"
   },
   {
@@ -828,7 +828,7 @@ const allProjects = [
     "description": "STAR-UNet runs rotational convolutions and Vision RWKV in parallel to capture vessel orientation and long-range spatial dependencies. It combines these features to produce pixel-level retinal vessel masks.",
     "date": "2026-05",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-fc484fc0d0f404ec.jpg",
+    "img": "images/papers-images/img-20260522-1.jpg",
     "link": "https://doi.org/10.1109/cvidl70130.2026.11637506"
   },
   {
@@ -836,7 +836,7 @@ const allProjects = [
     "description": "The fusion network uses both spatial and channel RWKV to combine information about objects in infrared images with textures from visible-light images. The authors evaluate the fused images on MSRS.",
     "date": "2026-05",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-7ed05b591617e5b0.jpg",
+    "img": "images/papers-images/img-20260522-2.jpg",
     "link": "https://doi.org/10.1109/prmvai70103.2026.11605729"
   },
   {
@@ -844,7 +844,7 @@ const allProjects = [
     "description": "MF-RWKV combines RWKV feature modeling with multiscale fusion to segment brain tumors and delineate their boundaries. The authors evaluate segmentation performance on two brain tumor imaging datasets.",
     "date": "2026-05",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-3e96f006d6024ca1.jpg",
+    "img": "images/papers-images/img-20260522-3.jpg",
     "link": "https://doi.org/10.1109/cvidl70130.2026.11637895"
   },
   {
@@ -868,7 +868,7 @@ const allProjects = [
     "description": "The authors use state tuning to adapt RWKV-v6-12B to terminology extraction from specialist texts. They use the extracted terms and question–answer pairs for domain adaptation.",
     "date": "2026-04-24",
     "tags": "Language",
-    "img": "images/papers-images/rwkv-478b6e295119a2bb.jpg",
+    "img": "images/papers-images/img-20260424-2.jpg",
     "link": "https://doi.org/10.1145/3829441.3829510"
   },
   {
@@ -908,7 +908,7 @@ const allProjects = [
     "description": "The authors train an accident anticipation model on driving videos using temporally shifted distillation. RepMixer encodes spatial features and an RWKV-derived module tracks changes over time. The study evaluates advance warning on real driving footage and runtime on a Jetson Orin Nano.",
     "date": "2026-04-20",
     "tags": "3D/4D",
-    "img": "images/papers-images/rwkv-c7395243fc5baeac.jpg",
+    "img": "images/papers-images/img-20260420-3.jpg",
     "link": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/cd6bca5b49813ec04556cd37eecb87dd-Abstract-Conference.html"
   },
   {
@@ -948,7 +948,7 @@ const allProjects = [
     "description": "XDenoiser uses convolutions to extract local detail and RWKV to model global structure in security screening X-ray images. It combines these representations to suppress noise.",
     "date": "2026-04-10",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-f54b5a117fd9817c.jpg",
+    "img": "images/papers-images/img-20260410-1.jpg",
     "link": "https://doi.org/10.1177/08953996261439076"
   },
   {
@@ -956,7 +956,7 @@ const allProjects = [
     "description": "RWKVFUSE combines two parallel encoders for medical image segmentation. Vision RWKV captures long-range dependencies and a convolutional encoder preserves fine spatial structure. The authors evaluate their fusion across imaging modalities.",
     "date": "2026-04-08",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-4f3d2586b61dad76.jpg",
+    "img": "images/papers-images/img-20260408-1.jpg",
     "link": "https://doi.org/10.1109/ISBI61048.2026.11515577"
   },
   {
@@ -980,7 +980,7 @@ const allProjects = [
     "description": "RWKV-ISTD pairs a wavelet-enhanced Vision RWKV encoder with a convolutional branch to represent small objects and their surroundings in infrared images. The authors evaluate the detector on two infrared imaging datasets.",
     "date": "2026-04-01",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-0d0e104258f490bc.jpg",
+    "img": "images/papers-images/img-20260401-1.jpg",
     "link": "https://wjfz.cbpt.cnki.net/portal/journal/portal/client/paper/99c50f86b68f5c43ace99529fae54075"
   },
   {
@@ -988,7 +988,7 @@ const allProjects = [
     "description": "The authors represent RWKV-style recurrent accumulators as a belief state with a mean and an uncertainty estimate. Both the policy and value function read this state. Experiments in environments with hidden noise test how the recurrence affects decisions.",
     "date": "2026-04-01",
     "tags": "Sequence",
-    "img": "images/papers-images/rwkv-e8c9e9f99153f87a.jpg",
+    "img": "images/papers-images/img-20260401-2.jpg",
     "link": "https://arxiv.org/abs/2604.09671"
   },
   {
@@ -996,7 +996,7 @@ const allProjects = [
     "description": "The authors decompose and denoise wind speed measurements, forecast each component with RWKV, and combine the forecasts. A slime mould optimization algorithm selects parameters for the forecasting model.",
     "date": "2026-03-31",
     "tags": "Sequence",
-    "img": "images/papers-images/rwkv-962b9a25ebe859ca.jpg",
+    "img": "images/papers-images/img-20260331-1.jpg",
     "link": "https://thesai.org/Publications/ViewPaper?Volume=17&Issue=3&Code=IJACSA&SerialNo=35"
   },
   {
@@ -1012,7 +1012,7 @@ const allProjects = [
     "description": "The authors train RWKV-TS on monitoring data from a concrete arch dam to predict its displacement. They compare its forecasting errors with those of other time-series models.",
     "date": "2026-03-27",
     "tags": "Sequence",
-    "img": "images/papers-images/rwkv-3d47758283bbf265.jpg",
+    "img": "images/papers-images/img-20260327-2.jpg",
     "link": "https://whyc.cbpt.cnki.net/portal/journal/portal/client/paper/bf5baed97a5415ddb0139a8a693f1dfb"
   },
   {
@@ -1044,7 +1044,7 @@ const allProjects = [
     "description": "RWKV-CD uses VRWKV6 to encode remotely sensed images of the same area at two points in time and detect changes in buildings. Among five backbones tested in the same detector, VRWKV6 achieved the highest F1 and IoU on all three datasets.",
     "date": "2026-03-26",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-762baaea61e7c9f1.jpg",
+    "img": "images/papers-images/img-20260326-4.jpg",
     "link": "https://doi.org/10.1109/JSTARS.2026.3677839"
   },
   {
@@ -1108,7 +1108,7 @@ const allProjects = [
     "description": "ZR²ViM adds a zigzag WKV scan to a vision Mamba model for medical image segmentation. With the rest of the architecture held fixed, the new scan improved Dice over bidirectional WKV on both ISIC18 and Synapse.",
     "date": "2026-03-04",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-0cd6a9dfb0898b01.jpg",
+    "img": "images/papers-images/img-20260304-3.jpg",
     "link": "https://doi.org/10.3389/fbinf.2026.1768786"
   },
   {
@@ -1116,7 +1116,7 @@ const allProjects = [
     "description": "MCUVLM-RWKV progressively writes visual features into an RWKV decoder's recurrent state to generate Chinese image captions on an STM32 microcontroller. The 1.02M-parameter model used 1.22 MB of peak inference memory in experiments spanning ten predefined scene categories.",
     "date": "2026-02-28",
     "tags": "General",
-    "img": "images/papers-images/rwkv-48595c23fc21c33f.jpg",
+    "img": "images/papers-images/img-20260228-1.jpg",
     "link": "https://cjournal.hep.com.cn/1673-3193/CN/10.62756/jnuc.issn.1673-3193.2025.09.0014"
   },
   {
@@ -1148,7 +1148,7 @@ const allProjects = [
     "description": "The authors use RWKV to model dependencies across spectral bands and estimate probabilities for entropy coding. They combine spectral, spatial, and bit-plane information and evaluate lossless compression on HyspecNet-11K.",
     "date": "2026-02-24",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-30c6d9964cc774a3.jpg",
+    "img": "images/papers-images/img-20260224-2.jpg",
     "link": "https://doi.org/10.1109/TGRS.2026.3667533"
   },
   {
@@ -1180,7 +1180,7 @@ const allProjects = [
     "description": "MS-RWKV-UNet adapts RWKV's multi-head scanning, boundary padding, and token shifts to two-dimensional images. The authors train separate configurations to compare the effects of scan direction and boundary handling on medical image segmentation.",
     "date": "2026-02-11",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-45edbbbfa58e3a52.jpg",
+    "img": "images/papers-images/img-20260211-1.jpg",
     "link": "https://wujns.whu.edu.cn/zh/article/doi/10.1051/wujns/2026311001/"
   },
   {
@@ -1196,7 +1196,7 @@ const allProjects = [
     "description": "SCIAU-Net uses dense Vision RWKV blocks in an unrolled ADMM network to fuse hyperspectral and multispectral features. On Pavia Center, removing this module reduced PSNR from 46.39 to 45.38 dB.",
     "date": "2026-02-06",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-20ad4c1654f11997.jpg",
+    "img": "images/papers-images/img-20260206-2.jpg",
     "link": "https://doi.org/10.1109/JSTARS.2026.3661580"
   },
   {
@@ -1244,7 +1244,7 @@ const allProjects = [
     "description": "H-RWKV combines RWKV TimeMix with Transformer attention in a single language model. The authors train different mixtures on SlimPajama-6B and compare them with all-RWKV and all-Transformer models.",
     "date": "2026-01-20",
     "tags": "General",
-    "img": "images/papers-images/rwkv-0a507886713fcb83.jpg",
+    "img": "images/papers-images/img-20260120-1.jpg",
     "link": "https://doi.org/10.1145/3786709.3786721"
   },
   {
@@ -1332,7 +1332,7 @@ const allProjects = [
     "description": "The authors compress RWKV with depthwise separable convolutions and low-rank decomposition to predict the remaining useful life of aircraft engines. On FD001, the models used 25%–40% fewer parameters than the Transformer baseline, with 8.0%–18.1% higher RMSE.",
     "date": "2026",
     "tags": "Sequence",
-    "img": "images/papers-images/rwkv-3ab00f7abc0b8edb.jpg",
+    "img": "images/papers-images/img-20260415-1.jpg",
     "link": "https://xddj.cbpt.cnki.net/portal/journal/portal/client/paper/5b9890bccb58860babff4755250b96b0"
   },
   {
@@ -1348,7 +1348,7 @@ const allProjects = [
     "description": "MARCS combines RWKV layers, convolutions, and cross-level attention to aggregate organ features at multiple spatial scales. The authors evaluate medical image segmentation on Synapse and ACDC.",
     "date": "2025-12-26",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-c28c8a59f52c6e13.jpg",
+    "img": "images/papers-images/img-20251226-1.jpg",
     "link": "https://doi.org/10.1109/aibdf67964.2025.11440735"
   },
   {
@@ -1372,7 +1372,7 @@ const allProjects = [
     "description": "Dense-RWKV connects RWKV blocks densely in a U-shaped network and uses high- and low-frequency information to guide synthesis across MRI modalities. The authors evaluate reconstruction quality on BraTS 2023.",
     "date": "2025-12-19",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-d98e560c968c145b.jpg",
+    "img": "images/papers-images/img-20251219-1.jpg",
     "link": "https://doi.org/10.1109/icvrv67992.2025.00036"
   },
   {
@@ -1388,7 +1388,7 @@ const allProjects = [
     "description": "VRWKV-MSA encodes whole-slide pathology images with Vision RWKV for cancer survival prediction. It aligns image and genomic features using optimal transport, then fuses them with bidirectional decaying cross-attention.",
     "date": "2025-12-12",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-d949ab8332b821c5.jpg",
+    "img": "images/papers-images/img-20251212-1.jpg",
     "link": "https://doi.org/10.1109/bddm68348.2025.11442002"
   },
   {
@@ -1428,7 +1428,7 @@ const allProjects = [
     "description": "The authors design eight bidirectional configurations of RWKV time mixing and channel mixing. They train encoders of comparable size from scratch and compare them on named entity recognition, phrase chunking, and Korean morphological and part-of-speech tagging.",
     "date": "2025-11-30",
     "tags": "Language",
-    "img": "images/papers-images/rwkv-91824d14ea4aae15.jpg",
+    "img": "images/papers-images/img-20251130-1.jpg",
     "link": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12548329"
   },
   {
@@ -1436,7 +1436,7 @@ const allProjects = [
     "description": "AFF-UNet-RWKV combines multiscale feature fusion with gated RWKV-lite 2D modules in a U-shaped network. The modules use large-kernel convolutions and axial pooling to aggregate spatial information. The authors evaluate deblurring on three MedMNIST tasks.",
     "date": "2025-11-21",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-adae02060fef6d4e.jpg",
+    "img": "images/papers-images/img-20251121-1.jpg",
     "link": "https://doi.org/10.1109/icicml67980.2025.11333678"
   },
   {
@@ -1564,7 +1564,7 @@ const allProjects = [
     "description": "Dil-RWKV combines dilated convolutions with RWKV temporal modeling to select arterial input functions from dynamic contrast-enhanced MRI. The authors evaluate the selections using multi-institutional data and expert cerebral blood volume maps.",
     "date": "2025-10-24",
     "tags": "Sequence",
-    "img": "images/papers-images/rwkv-2a00bc548b185c44.jpg",
+    "img": "images/papers-images/img-20251024-1.jpg",
     "link": "https://doi.org/10.1109/icsps66615.2025.11347848"
   },
   {
@@ -1580,7 +1580,7 @@ const allProjects = [
     "description": "μRWKV adapts RWKV's input projection and regression head for greenhouse temperature and energy load forecasting under memory constraints. The authors compare it with tuned LSTM and GRU models using measurements collected in winter.",
     "date": "2025-10-14",
     "tags": "Sequence",
-    "img": "images/papers-images/rwkv-11646a4667a669d4.jpg",
+    "img": "images/papers-images/img-20251014-1.jpg",
     "link": "https://doi.org/10.1109/iecon58223.2025.11221899"
   },
   {
@@ -1660,7 +1660,7 @@ const allProjects = [
     "description": "EndoNet uses content-aware RWKV to aggregate spatial and temporal information for endoscopic video super-resolution. The authors train and evaluate it on synthetic endoscopic videos and compare it with convolutional networks and Transformers.",
     "date": "2025-09-16",
     "tags": "3D/4D",
-    "img": "images/papers-images/rwkv-79800645e355870f.jpg",
+    "img": "images/papers-images/img-20250916-1.jpg",
     "link": "https://openreview.net/forum?id=si22iakiB5"
   },
   {
@@ -1796,7 +1796,7 @@ const allProjects = [
     "description": "A dual encoder pairs RWKV-SAM with UNeXt and fuses their features for pixel-level segmentation of remote sensing imagery. The authors evaluate the model on Vaihingen and LoveDA.",
     "date": "2025-08-03",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-0a38d39485a5a8a9.jpg",
+    "img": "images/papers-images/img-20250803-1.jpg",
     "link": "https://doi.org/10.1109/igarss55030.2025.11243424"
   },
   {
@@ -1804,7 +1804,7 @@ const allProjects = [
     "description": "HRRS-VRWKV combines bidirectional Vision RWKV with multiscale texture features to segment land cover in high-resolution remote sensing images. The authors evaluate accuracy and computational efficiency on LoveDA.",
     "date": "2025-08-03",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-e754637fefae2956.jpg",
+    "img": "images/papers-images/img-20250803-2.jpg",
     "link": "https://doi.org/10.1109/igarss55030.2025.11243309"
   },
   {
@@ -2092,7 +2092,7 @@ const allProjects = [
     "description": "BioRWKV uses leaky integrate-and-fire neurons, event timing, and spike-timing-dependent plasticity in a spiking sequence model. The authors also introduce BioViRWKV, a vision variant with patch embeddings and positional encoding.",
     "date": "2025-05-16",
     "tags": "General",
-    "img": "images/papers-images/rwkv-9dba1d28d74a6fff.jpg",
+    "img": "images/papers-images/img-20250516-2.jpg",
     "link": "https://doi.org/10.1109/icicr65456.2025.00153"
   },
   {
@@ -2132,7 +2132,7 @@ const allProjects = [
     "description": "The authors derive an implicit attention formulation for gated linear recurrent networks. They fine-tune the final layer of a 430M-parameter RWKV model on IMDb and perturb its inputs to identify words that influence sentiment predictions.",
     "date": "2025-05-01",
     "tags": "Language",
-    "img": "images/papers-images/rwkv-5382483844597c94.jpg",
+    "img": "images/papers-images/img-20250501-1.jpg",
     "link": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/4db16435e3a5a2ef3fc39b8f0d12498d-Abstract-Conference.html"
   },
   {
@@ -2156,7 +2156,7 @@ const allProjects = [
     "description": "WuNeng combines RWKV-7's recurrent state with attention. The authors describe knowledge distillation, supervised fine-tuning, and preference fine-tuning and report training settings and language model evaluations for each stage.",
     "date": "2025-04-27",
     "tags": "General",
-    "img": "images/papers-images/rwkv-2caea30c23e249fe.jpg",
+    "img": "images/papers-images/img-20250427-1.jpg",
     "link": "https://arxiv.org/abs/2504.19191"
   },
   {
@@ -2164,7 +2164,7 @@ const allProjects = [
     "description": "CrossWKV combines cross-attention for RWKV-7 with low-rank adaptation to condition image generation on text. The authors report preliminary ImageNet experiments and identify the FID and CLIP scores as still under verification.",
     "date": "2025-04-19",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-cbeb5ecf094a16f6.jpg",
+    "img": "images/papers-images/img-20250419-1.jpg",
     "link": "https://arxiv.org/abs/2504.14260"
   },
   {
@@ -2188,7 +2188,7 @@ const allProjects = [
     "description": "The authors add a Meta-State layer to RWKV-7 and report training losses for four model sizes on The Pile. They also discuss how greater state capacity could support a mixture-of-experts architecture.",
     "date": "2025-04-11",
     "tags": "General",
-    "img": "images/papers-images/rwkv-9858c65745582d66.jpg",
+    "img": "images/papers-images/img-20250411-1.jpg",
     "link": "https://arxiv.org/abs/2504.08247"
   },
   {
@@ -2196,7 +2196,7 @@ const allProjects = [
     "description": "The authors fine-tune a 7B-parameter RWKV-v5 model on OpenHermes 2.5 and intervene on its activations to steer responses. They test whether interpretability methods developed for Transformers also apply to recurrent language models.",
     "date": "2025-04-11",
     "tags": "Language",
-    "img": "images/papers-images/rwkv-d283a2e45312e513.jpg",
+    "img": "images/papers-images/img-20250411-2.jpg",
     "link": "https://ojs.aaai.org/index.php/AAAI/article/view/34969"
   },
   {
@@ -2220,7 +2220,7 @@ const allProjects = [
     "description": "The authors freeze RWKV-7's weights and optimize its recurrent state to adapt to a task with additional test-time computation. In the published benchmark table, the authors identify only the baseline scores as verified.",
     "date": "2025-04-07",
     "tags": "Language",
-    "img": "images/papers-images/rwkv-abdbdf0b8400c6d6.jpg",
+    "img": "images/papers-images/img-20250407-2.jpg",
     "link": "https://arxiv.org/abs/2504.05097"
   },
   {
@@ -2228,7 +2228,7 @@ const allProjects = [
     "description": "RWKVTTS uses RWKV-7 to model text and speech sequences for text-to-speech synthesis. The authors report subjective listening results and release synthesis code and model weights.",
     "date": "2025-04-04",
     "tags": "Audio",
-    "img": "images/papers-images/rwkv-ac6b03a12bbcf315.jpg",
+    "img": "images/papers-images/img-20250404-1.jpg",
     "link": "https://arxiv.org/abs/2504.03289"
   },
   {
@@ -2364,7 +2364,7 @@ const allProjects = [
     "description": "The authors add position-aware shifts, local convolutions, and routing gates to an RWKV language model. They compare text generation across configurations and measure inference time with short context windows.",
     "date": "2025-02-21",
     "tags": "Language",
-    "img": "images/papers-images/rwkv-b0173c681dcec49d.jpg",
+    "img": "images/papers-images/img-20250221-2.jpg",
     "link": "https://arxiv.org/abs/2502.15485"
   },
   {
@@ -2372,7 +2372,7 @@ const allProjects = [
     "description": "The authors extract sentence embeddings from different hidden layers of pretrained RWKV-v6-Finch-1B6 and compare them with human semantic labels on MRPC. In this zero-shot experiment, RWKV had lower Spearman correlation than the GloVe baseline.",
     "date": "2025-02-20",
     "tags": "Language",
-    "img": "images/papers-images/rwkv-8209c1e5e16257fe.jpg",
+    "img": "images/papers-images/img-20250220-1.jpg",
     "link": "https://arxiv.org/abs/2502.14620"
   },
   {
@@ -2572,7 +2572,7 @@ const allProjects = [
     "description": "This survey traces how RWKV's linear attention and recurrent state evolved across architecture variants. It covers applications in language modeling, computer vision, and 3D point cloud processing, alongside open questions about training and inference efficiency.",
     "date": "2024-11-05",
     "tags": "General",
-    "img": "images/papers-images/rwkv-613e33bcec3eb03d.jpg",
+    "img": "images/papers-images/img-20241105-1.jpg",
     "link": "https://arxiv.org/abs/2411.02795"
   },
   {
@@ -2596,7 +2596,7 @@ const allProjects = [
     "description": "The authors apply a new floating-point format and approximate multiplication to pretrained RWKV models ranging from 169M to 3B parameters. They compare inference after numerical conversion and evaluate a processing-in-memory hardware design.",
     "date": "2024-10-27",
     "tags": "General",
-    "img": "images/papers-images/rwkv-d85afad4bc88b61a.jpg",
+    "img": "images/papers-images/img-20241027-1.jpg",
     "link": "https://doi.org/10.1145/3676536.3676776"
   },
   {
@@ -2644,7 +2644,7 @@ const allProjects = [
     "description": "RWKV-DCCRN combines RWKV temporal modeling with deep complex convolutions to recover speech from a noisy single-channel signal. The authors compare it with DCCRN on VoiceBank+DEMAND.",
     "date": "2024-09-21",
     "tags": "Audio",
-    "img": "images/papers-images/rwkv-b0928a95beea6100.jpg",
+    "img": "images/papers-images/img-20240921-1.jpg",
     "link": "https://doi.org/10.1109/icicsp62589.2024.10809073"
   },
   {
@@ -2740,7 +2740,7 @@ const allProjects = [
     "description": "Shared latent variables connect a robot motion model to a frozen RWKV language model. The authors include RWKV's language prediction loss in the joint training objective and evaluate the relationship between language and movement in simulation.",
     "date": "2024-07-12",
     "tags": "Sequence",
-    "img": "images/papers-images/rwkv-63e7cf97c81e1a07.jpg",
+    "img": "images/papers-images/img-20240712-1.jpg",
     "link": "https://arxiv.org/abs/2407.09044"
   },
   {
@@ -2780,7 +2780,7 @@ const allProjects = [
     "description": "SpikeGPT incorporates RWKV time mixing into a spiking neural network for generative language modeling. The authors evaluate two model sizes up to 216M parameters and use ablations to examine the components responsible for temporal modeling.",
     "date": "2024-06",
     "tags": "Language",
-    "img": "images/papers-images/rwkv-10f3f5b92ce1e93b.jpg",
+    "img": "images/papers-images/img-20240621-1.jpg",
     "link": "https://openreview.net/forum?id=gcf1anBL9e"
   },
   {
@@ -2828,7 +2828,7 @@ const allProjects = [
     "description": "The authors adapt RWKV sequence mixing to mix instances across a whole-slide image, aggregating features from large numbers of pathology image patches. They compare slide-level classification performance on two datasets.",
     "date": "2024-03-06",
     "tags": "Image",
-    "img": "images/papers-images/rwkv-3e3419da281ae6aa.jpg",
+    "img": "images/papers-images/img-20240306-1.jpg",
     "link": "https://link.springer.com/chapter/10.1007/978-981-97-1335-6_29"
   },
   {
@@ -2868,7 +2868,7 @@ const allProjects = [
     "description": "The authors use RWKV as the language model backbone for low-resource translation between Mongolian and Chinese. They train with contrastive learning and perturbations and evaluate translation quality.",
     "date": "2023-11-26",
     "tags": "Language",
-    "img": "images/papers-images/rwkv-2a42cf308ad0b156.jpg",
+    "img": "images/papers-images/img-20231126-1.jpg",
     "link": "https://link.springer.com/chapter/10.1007/978-981-99-8132-8_25"
   },
   {
@@ -2884,7 +2884,7 @@ const allProjects = [
     "description": "ProSG uses synthetic gradients to help recurrent language models retain early instructions during generation. On the MuSI multistage instruction dataset, adding ProSG to the same RWKV-4-0.4B model raised accuracy from 69.8% to 76.1%.",
     "date": "2023-11-03",
     "tags": "Language",
-    "img": "images/papers-images/rwkv-032ecdd11746dd1d.jpg",
+    "img": "images/papers-images/img-20231103-1.jpg",
     "link": "https://arxiv.org/abs/2311.01981"
   },
   {
@@ -2900,7 +2900,7 @@ const allProjects = [
     "description": "RWKVCC pretrains RWKV on both code tokens and abstract syntax trees so it can learn from source text and program structure. The authors evaluate code completion using accuracy, exact match, and edit similarity.",
     "date": "2023-10-04",
     "tags": "Language",
-    "img": "images/papers-images/rwkv-b647ad9f30c435a7.jpg",
+    "img": "images/papers-images/img-20231004-1.jpg",
     "link": "https://www.researchsquare.com/article/rs-3387525/v1"
   },
   {
