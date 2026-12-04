@@ -1,7 +1,7 @@
 const allProjects = [
   {
     "title": "When Less Memory Helps: Selective Recall and Compression Pressure in Recurrent Models",
-    "description": "The authors test how RWKV-7 allocates limited state capacity on biographical cue recall and synthetic tasks. On a task with 256 biographies, fine-tuning raised cue-recall accuracy from 8% to 97%.",
+    "description": "Fine-tuning raised RWKV-7’s recall accuracy from 8% to 97% when a full name identified the target among 256 biographies. In synthetic recall tests, models with smaller recurrent states relied on cues even for shorter lists.",
     "date": "2026-11-30",
     "tags": "Language",
     "img": "images/papers-images/rwkv-7dd67d41b709e56c.jpg",
