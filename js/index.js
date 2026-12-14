@@ -1,5 +1,61 @@
 const allProjects = [
   {
+    "title": "Crop Leaf Lesion Phenotyping with a Linear-Complexity RWKV Network: Accuracy Limits and Applicability",
+    "description": "This study evaluates a 15.7M-parameter linear-key RWKV-UNet variant for crop leaf lesion segmentation under a three-seed protocol. Switching to fp32 raised soft-Dice from 0.400 to 0.487 while cutting cross-seed standard deviation from 0.049 to 0.021, and the model completed whole-image 2048×2048 passes where two baselines ran out of memory.",
+    "date": "2026-12-11",
+    "tags": "Image",
+    "img": "images/papers-images/img-20261211-1.jpg",
+    "link": "https://www.mdpi.com/2223-7747/15/24/3932"
+  },
+  {
+    "title": "FEGF-Net: A Fuzzy-Aware Edge–Global Fusion Network for Skin Lesion Segmentation Using Differentiable Mamdani Inference and Hybrid PSO–ASO",
+    "description": "FEGF-Net pairs a ConvNeXt-Base encoder with a three-iteration RWKV-EGF edge–global fusion block using four-way shift and linear-complexity RWKV attention, followed by differentiable Mamdani fuzzy inference. Under five-fold cross-validation, it achieved Dice scores of 93.19% on ISIC 2016, 91.93% on ISIC 2017, and 93.17% on HAM10000.",
+    "date": "2026-12-10",
+    "tags": "Image",
+    "img": "images/papers-images/img-20261210-1.jpg",
+    "link": "https://www.mdpi.com/2076-3417/16/24/12262"
+  },
+  {
+    "title": "Lightweight low-light image enhancement via RWKV and texture-structure decoupling",
+    "description": "TSLR decouples low-light images into structural skeletons and fine textures via semi-sparse filtering and embeds RWKV blocks for global modeling. With only 47k parameters and 1.30G FLOPs, it reaches 25.71 dB, 28.24 dB, and 26.89 dB PSNR on LOL-v1, LOL-v2 real, and LOL-v2 synthetic.",
+    "date": "2026-12-09",
+    "tags": "Image",
+    "img": "images/papers-images/img-20261209-1.jpg",
+    "link": "https://iopscience.iop.org/article/10.1088/1361-6501/aec6be"
+  },
+  {
+    "title": "Optimized transformer-LPI and hybrid RWKV-GRU neural networks for solar PV power imputation and forecasting",
+    "description": "To handle missing historical records in solar photovoltaic forecasting, this framework combines a Transformer-LPI imputation network with a hybrid RWKV-GRU forecasting model optimized by the hummingbird algorithm. At a 90% missing rate under MCARP, the hybrid RWKV-GRU network achieved an RMSE of 1.24, MAPE of 6.46, and MAE of 6.33.",
+    "date": "2026-12-07",
+    "tags": "Sequence",
+    "img": "images/papers-images/img-20261207-1.jpg",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2949821X26007246"
+  },
+  {
+    "title": "TopoRWKV: Topology-aware RWKV for 3D point cloud learning via geometry-informed local interaction",
+    "description": "TopoRWKV builds a 3D point cloud encoder on RWKV-7 using parameter-free Soft-TMS and Geometry-Calibrated Local Aggregation (GCLA) alongside Hilbert serialization. On ScanObjectNN PB_T50_RS, it improves accuracy by 2.85 percentage points over the RWKV baseline while GCLA cuts local-branch FLOPs by 87.5% and added latency by 38.0% versus edge-wise MLPs.",
+    "date": "2026-12-03",
+    "tags": "3D/4D",
+    "img": "images/papers-images/img-20261203-1.jpg",
+    "link": "https://doi.org/10.1016/j.neucom.2026.135884"
+  },
+  {
+    "title": "DRS-RWKV: Degradation-Residual Guided Sparse RWKV Proximal Unfolding Module for Pansharpening",
+    "description": "DRS-RWKV decomposes high-resolution multispectral images into an upsampled spectral base and sparse residual code, back-projecting LRMS and PAN degradation residuals across three unfolding stages to modulate an RWKV mixer with PAN edge priors. On reduced-resolution WorldView-2, it reaches 42.15 dB PSNR (+0.45 dB over Pan-Mamba, +0.13 dB over RWKVFusion) and lowers ERGAS to 0.96.",
+    "date": "2026-12-02",
+    "tags": "Image",
+    "img": "images/papers-images/img-20261202-1.jpg",
+    "link": "https://ieeexplore.ieee.org/document/11821374/"
+  },
+  {
+    "title": "GAC-R: An Infrared Small Target Detection Model Based on Gaussian Annular Convolution Coupled with the RWKV Architecture",
+    "description": "GAC-R pairs a PSF-inspired Gaussian Annular Convolution (GAC) with an Aggregated-Shift A-RWKV block to capture global context at linear complexity for infrared small target detection. It achieves the highest IoU and detection probability on NUAA-SIRST and IRSTD-1k while reaching 46.56 FPS on UAVB.",
+    "date": "2026-12-01",
+    "tags": "Image",
+    "img": "images/papers-images/img-20261201-1.jpg",
+    "link": "https://ieeexplore.ieee.org/document/11791829/"
+  },
+  {
     "title": "When Less Memory Helps: Selective Recall and Compression Pressure in Recurrent Models",
     "description": "Fine-tuning raised RWKV-7’s recall accuracy from 8% to 97% when a full name identified the target among 256 biographies. In synthetic recall tests, models with smaller recurrent states relied on cues even for shorter lists.",
     "date": "2026-11-30",
@@ -14,6 +70,14 @@ const allProjects = [
     "tags": "Image",
     "img": "images/papers-images/img-20261126-1.jpg",
     "link": "https://www.mdpi.com/2075-4418/16/23/4000"
+  },
+  {
+    "title": "RWKV-Med: A Lightweight Hybrid RWKV-Hyena Network with Axial Decoder Refinement for Skin Lesion Segmentation",
+    "description": "RWKV-Med places quad-directional shift and bidirectional WKV blocks in high-resolution early stages and HyenaPixel blocks in late stages, refined by an all-MLP axial decoder. With 0.69M parameters and 0.55 GFLOPs, it reaches 90.35%, 84.60%, and 84.95% mIoU on ISIC 2016–2018, with RWKV stages adding 0.97 mIoU in ablation.",
+    "date": "2026-11-25",
+    "tags": "Image",
+    "img": "images/papers-images/img-20261125-1.jpg",
+    "link": "https://www.researchsquare.com/article/rs-11647761/v1"
   },
   {
     "title": "RWKV-MIL: Efficient Weakly Supervised Histopathology Image Segmentation via Hilbert Curve-Based Linear Attention",
